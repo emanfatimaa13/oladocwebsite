@@ -1,0 +1,160 @@
+.box {
+    height: 300px;
+    background-color: brown;
+
+  }
+
+  .org {
+    color: orange;
+  }
+
+  h1 {
+    padding: 40px 30px;
+  }
+
+  .adj {
+    margin-top: -40px;
+    margin-left: 30px;
+  }
+  .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .search-box {
+    max-width: 900px;
+    margin-top: 20px;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+  }
+
+  .search-box input {
+    border: none;
+    padding: 15px;
+    outline: none;
+    width: 100%;
+  }
+  .divider {
+    width: 1px;
+    background: #ddd;
+  }
+
+  .detect-btn {
+    border: none;
+    background: white;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+  }
+
+  .search-btn {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 0 30px;
+    font-weight: bold;
+  }
+  .search-btn:hover {
+    background: darkorange;
+  }
+
+  .card {
+    width: 250px;
+    margin-top: 20px;
+    border: 1px solid gainsboro;
+    border-radius: 10px;
+  }
+
+  .card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    background-color: whitesmoke;
+  }
+
+  .decor {
+    text-decoration: none;
+    color: black;
+  }
+  .mrg {
+    margin-top: 30px;
+  }
+
+  .btn1 {
+    font-weight: bold;
+    color: darkblue;
+    border: 1px solid lightgray;
+    margin: 10px;
+    background-color: white;
+    border-radius:8px; 
+    width: 35px;
+    height: 30px;
+   font-size: 15px;
+  }
+
+  .search-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid lightgrey;
+    border-radius: 20px;
+    width: 600px;
+    padding: 5px;
+    margin-left: 40px;
+    margin-top: 20px;
+    height: 50px;
+    background-color: white;
+
+  }
+
+  .search-container input {
+    border: none;
+    outline: none;
+    flex: 1;
+
+  }
+
+  .font {
+    font-style: italic;
+    margin: 10px;
+  }
+
+  .card {
+    border-radius: 20px;
+  }
+
+  .card-title {
+    margin-bottom: 30px;
+  }
+
+  .card-text {
+    margin-top: 15px;
+  }
+
+  a {
+    color: darkgray;
+  }
+
+  .con {
+    margin-top: 100px;
+  }
+
+  .left {
+    margin-top: 90px;
+    margin-left: 90px;
+  }
+
+  .padd {
+    padding-left: 20px;
+    font-size: x-large;
+    color: grey;
+
+  }
+
+  body {
+    background-color: whitesmoke;
+  }

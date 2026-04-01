@@ -1,0 +1,47 @@
+.doctor{
+    height: 80px;
+    width: 90px;
+}
+.icon{
+    width: 150px;
+    height: 170px;
+    object-fit: contain;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+.obesity{
+    transform: scale(0.9);
+}
+.carousel{
+    margin: 100px auto;
+    width: 90%;
+    border: 5px solid white;
+    display: flex;
+    overflow: auto;
+    gap: 1em;
+}
+.carousel::-webkit-scrollbar{
+    display:none ;
+}
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 5s infinite linear;
+}
+.card{
+    flex: 0 0 5em ;
+    height: 5em;
+    padding: 1em;
+    background-attachment: white;
+    text-align: center;
+    align-content: center;
+}
+@keyframes spin{
+    from{translate:0;}
+    to{translate:-100%;}
+}
